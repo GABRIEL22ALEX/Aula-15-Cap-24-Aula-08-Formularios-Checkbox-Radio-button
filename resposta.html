@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulário de Preferências</title>
+</head>
+<body>
+    <h1>Formulário de Preferências</h1>
+    <form action="cadastro.php" method="get" autocomplete="on">
+        <fieldset>
+            <legend>Turno de Estudo</legend>
+            <input type="radio" name="turno" id="iturno_m" value="M" checked>
+            <label for="iturno_m">Manhã</label><br>
+            
+            <input type="radio" name="turno" id="iturno_t" value="T">
+            <label for="iturno_t">Tarde</label><br>
+            
+            <input type="radio" name="turno" id="iturno_n" value="N">
+            <label for="iturno_n">Noite</label>
+        </fieldset>
+
+        <fieldset>
+            <legend>Tecnologias de Interesse</legend>
+            <input type="checkbox" name="tech_html" id="itech_html" checked>
+            <label for="itech_html">HTML5</label><br>
+            
+            <input type="checkbox" name="tech_css" id="itech_css" checked>
+            <label for="itech_css">CSS3</label><br>
+            
+            <input type="checkbox" name="tech_js" id="itech_js">
+            <label for="itech_js">JavaScript</label><br>
+            
+            <input type="checkbox" name="tech_py" id="itech_py">
+            <label for="itech_py">Python</label>
+        </fieldset>
+
+        <p>
+            <input type="submit" value="Enviar">
+            <input type="reset" value="Limpar">
+        </p>
+    </form>
+</body>
+</html>
